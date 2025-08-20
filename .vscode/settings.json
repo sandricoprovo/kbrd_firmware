@@ -1,0 +1,8 @@
+{
+  "[c]": {
+    "editor.wordWrap": "off"
+  },
+  "[cpp]": {
+    "editor.wordWrap": "off"
+  }
+}
